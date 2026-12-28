@@ -219,7 +219,7 @@ body {
   .pub-meta {
     display: flex;
     align-items: center;
-    gap: 1em;
+    gap: 0.5rem;
 
     @media (max-width: 600px) {
       flex-direction: column;
